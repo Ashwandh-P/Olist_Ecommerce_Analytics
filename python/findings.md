@@ -224,10 +224,10 @@ Seller comparisons should consider both revenue and order volume. A high average
 - Average delivery duration: 12.56 days.  
 - Median delivery duration: 10.22 days.  
 - Early deliveries: 88,644.  
-- Late deliveries: 6,534.  
+- Late deliveries: 7826.  
 - Early delivery rate: 91.89%.  
-- Late delivery rate: 6.77%.  
-- On-time deliveries: 1.34%.
+- Late delivery rate: 8.11%.  
+- On-time deliveries: 0.
 
 ### Estimated vs Actual Delivery
 
