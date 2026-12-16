@@ -1,4 +1,4 @@
-\# Olist E-commerce Analysis Report
+# Olist E-commerce Analysis Report
 
 
 
@@ -6,7 +6,7 @@ This folder contains the final business analysis report for the \*\*Olist E-comm
 
 
 
-\## Report Overview
+## Report Overview
 
 
 
@@ -14,7 +14,7 @@ The report presents an end-to-end analysis of the Brazilian E-Commerce Public Da
 
 
 
-\## Report Contents
+## Report Contents
 
 
 
@@ -56,7 +56,7 @@ The final report covers:
 
 
 
-\## Tools and Technologies
+## Tools and Technologies
 
 
 
@@ -70,11 +70,11 @@ The final report covers:
 
 
 
-\## Main Deliverable
+## Main Deliverable
 
 
 
-\*\*Olist\_Ecommerce\_Analysis\_Report.pdf\*\*
+**Olist\_Ecommerce\_Analysis\_Report.pdf**
 
 
 
@@ -82,7 +82,7 @@ A consolidated business report presenting the analytical process, important find
 
 
 
-\## Purpose
+## Purpose
 
 
 
